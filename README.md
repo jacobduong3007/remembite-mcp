@@ -1,5 +1,7 @@
 # Remembite MCP connector
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jacobduong3007-remembite-mcp-366e6aa2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jacobduong3007-remembite-mcp-366e6aa2)
+
 Remembite is a food log your AI writes to. You tell Claude or ChatGPT what you ate. Your AI works out the grams, calories, protein, carbs and fat, and Remembite saves the meal with the values it sends. If an item's macros add up to more calories than the item, or its calories are far from a USDA-based reference food, nothing is saved and your AI asks you first.
 
 - Website: https://remembite.com
